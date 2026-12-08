@@ -381,9 +381,14 @@
     .proof-card video {
       width: 100%;
       height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
       display: block;
       background: #111111;
     }
+
+    /* shih tzu: corta mais em cima para manter o filhote na caminha */
+    .proof-card video[poster="poster-depoimento-shihtzu.jpg"] { object-position: 50% 70%; }
 
     .proof-arrow {
       position: absolute;
